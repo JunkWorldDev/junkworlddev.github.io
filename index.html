@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Junk World — Independent Game Studio</title>
+  <meta name="description" content="Official website of Junk World, an independent mobile game studio from Kazakhstan creating Junk Tower.">
+  <meta name="theme-color" content="#0b6ce0">
+  <link rel="canonical" href="https://junkworlddev.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Junk World">
+  <meta property="og:title" content="Junk World — Independent Game Studio">
+  <meta property="og:description" content="Independent mobile game studio from Kazakhstan crafting tactile, humorous physics arcade games. First title: Junk Tower.">
+  <meta property="og:url" content="https://junkworlddev.github.io/">
+  <meta property="og:image" content="https://junkworlddev.github.io/assets/banner-junk-tower.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Junk World — Independent Game Studio">
+  <meta name="twitter:description" content="Independent mobile game studio from Kazakhstan. Debut title: Junk Tower.">
+  <meta name="twitter:image" content="https://junkworlddev.github.io/assets/banner-junk-tower.jpg">
+  <link rel="icon" type="image/png" href="./assets/logo-junk-world.png">
+  <link rel="apple-touch-icon" href="./assets/logo-junk-world.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Junk World Home">
+        <img class="brand-logo" src="./assets/logo-junk-world.png" alt="Junk World studio emblem with mechanic cat" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">JUNK WORLD</span>
+          <span class="brand-sub" data-i18n="brandSub">Indie Game Studio</span>
+        </span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+          <a class="nav-link" href="#home" data-i18n="navHome">Home</a>
+          <a class="nav-link" href="#games" data-i18n="navGames">Games</a>
+          <a class="nav-link" href="#about" data-i18n="navAbout">About</a>
+          <a class="nav-link" href="#support" data-i18n="navSupport">Support</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker" data-i18n="heroKicker">Independent Game Studio • Kazakhstan</div>
+          <h1 class="hero-title" id="hero-heading">
+            <span data-i18n="heroTitleStart">Crafted from scrap.</span>
+            <br>
+            <span class="hero-title-accent" data-i18n="heroTitleAccent">Built for fun.</span>
+          </h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Junk World is an independent mobile game studio creating playful, physics-driven arcade games with industrial cartoon charm and unmistakable character.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#games" data-i18n="heroCtaGames">Explore Junk Tower</a>
+            <a class="btn btn-secondary" href="#support" data-i18n="heroCtaSupport">Contact Studio</a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-meta-item"><span class="meta-dot" aria-hidden="true"></span><span data-i18n="heroMeta1">First title: Junk Tower</span></span>
+            <span class="hero-meta-item"><span class="meta-dot" aria-hidden="true"></span><span data-i18n="heroMeta2">Android • Mobile Arcade</span></span>
+            <span class="hero-meta-item"><span class="meta-dot" aria-hidden="true"></span><span data-i18n="heroMeta3">Closed Testing Prep</span></span>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="hero-banner-wrap">
+            <img
+              class="hero-banner-img"
+              src="./assets/banner-junk-tower.jpg"
+              alt="Junk Tower official feature artwork showing the mechanic cat operating a yellow crane over a tower of stacked scrap"
+              width="1024"
+              height="500"
+            >
+          </div>
+          <div class="hero-spotlight-bar">
+            <div class="spotlight-left">
+              <img
+                class="spotlight-icon"
+                src="./assets/icon-junk-tower.png"
+                alt="Junk Tower official game icon"
+                width="56"
+                height="56"
+              >
+              <div>
+                <h2 class="spotlight-title">JUNK TOWER</h2>
+                <div class="spotlight-status">
+                  <span class="status-beacon" aria-hidden="true"></span>
+                  <span data-i18n="spotlightStatus">Preparing for Closed Testing</span>
+                </div>
+              </div>
+            </div>
+            <a class="spotlight-link" href="#games" data-i18n="spotlightJump">Details ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hazard-strip" aria-hidden="true"></div>
+
+    <!-- GAMES SECTION -->
+    <section class="section games-section" id="games" aria-labelledby="games-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag" data-i18n="gamesTag">01 // Games</span>
+            <h2 class="section-title" id="games-heading" data-i18n="gamesTitle">Studio Games</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="gamesSubtitle">
+            Our debut mobile title is currently in final preparation for closed testing, with room in the workshop for what comes next.
+          </p>
+        </div>
+
+        <!-- GAME CATALOG ENTRY #01: JUNK TOWER -->
+        <article class="game-feature" data-game-id="junk-tower" aria-label="Junk Tower">
+          <div class="game-top">
+            <div class="game-info">
+              <div class="game-brand-row">
+                <img
+                  class="game-logo-sign"
+                  src="./assets/logo-junk-tower.png"
+                  alt="Junk Tower official logo"
+                  width="170"
+                  height="128"
+                  loading="lazy"
+                >
+                <img
+                  class="game-icon-frame"
+                  src="./assets/icon-junk-tower.png"
+                  alt="Junk Tower app icon"
+                  width="74"
+                  height="74"
+                  loading="lazy"
+                >
+              </div>
+
+              <p class="game-summary" data-i18n="gameSummary">
+                Junk Tower is a physics-based tower-stacking arcade game set in a lively junkyard. Swing the crane, drop quirky scrap from old TVs to washing machines, keep your wobbly stack standing, and climb toward the clouds with our mechanic cat cheering you on.
+              </p>
+
+              <ul class="game-highlights">
+                <li data-i18n="gameBullet1">Tactile one-tap crane drops with unpredictable scrap physics.</li>
+                <li data-i18n="gameBullet2">Expressive mechanic cat companion reacting to every risky landing.</li>
+                <li data-i18n="gameBullet3">Built for quick, replayable mobile sessions in English and Russian.</li>
+              </ul>
+
+              <div class="status-plate">
+                <div>
+                  <span class="status-plate-label" data-i18n="statusLabel">Current Development Status</span>
+                  <span class="status-plate-value">
+                    <span class="status-beacon" aria-hidden="true"></span>
+                    <span data-i18n="statusValue">Preparing for Closed Testing</span>
+                  </span>
+                </div>
+                <a class="btn btn-primary" href="#support" data-i18n="statusCta">Ask About Testing</a>
+              </div>
+              <p class="status-plate-note" data-i18n="statusNote">
+                Google Play release is planned after closed testing. No public download link is active yet.
+              </p>
+            </div>
+
+            <div class="game-art-column">
+              <div class="game-promo-frame">
+                <img
+                  src="./assets/banner-junk-tower.jpg"
+                  alt="Junk Tower official promotional banner"
+                  width="1024"
+                  height="500"
+                  loading="lazy"
+                >
+              </div>
+              <div class="game-specs-strip">
+                <div class="spec-cell">
+                  <span class="spec-label" data-i18n="specPlatformLabel">Platform</span>
+                  <span class="spec-value" data-i18n="specPlatformValue">Android</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label" data-i18n="specGenreLabel">Genre</span>
+                  <span class="spec-value" data-i18n="specGenreValue">Physics Arcade</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label" data-i18n="specLangLabel">Languages</span>
+                  <span class="spec-value" data-i18n="specLangValue">EN / RU</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- REAL GAMEPLAY SCREENSHOTS (Dynamically localized EN / RU) -->
+          <div class="screenshots-block">
+            <div class="screenshots-head">
+              <h3 class="screenshots-title" data-i18n="screensTitle">Real In-Game Screenshots (EN)</h3>
+              <span class="screenshots-hint" data-i18n="screensHint">Click any capture to inspect full size</span>
+            </div>
+
+            <div class="screenshots-grid">
+              <figure class="screen-item">
+                <button type="button" class="screen-btn" data-open-screen="0" aria-label="Open screenshot 1 in full size">
+                  <img
+                    data-screen-index="0"
+                    src="./assets/screens/en/01-junkyard.jpg"
+                    alt="Junk Tower gameplay screenshot: start of round on the junkyard with crane and mechanic cat"
+                    width="720"
+                    height="1280"
+                    loading="lazy"
+                  >
+                </button>
+                <figcaption class="screen-caption" data-i18n="screen1Caption">01 — Junkyard start, crane &amp; mechanic cat</figcaption>
+              </figure>
+
+              <figure class="screen-item">
+                <button type="button" class="screen-btn" data-open-screen="1" aria-label="Open screenshot 2 in full size">
+                  <img
+                    data-screen-index="1"
+                    src="./assets/screens/en/02-colorful-tower.jpg"
+                    alt="Junk Tower gameplay screenshot: colorful tower of stacked scrap items"
+                    width="720"
+                    height="1280"
+                    loading="lazy"
+                  >
+                </button>
+                <figcaption class="screen-caption" data-i18n="screen2Caption">02 — Stacking eccentric scrap mid-round</figcaption>
+              </figure>
+
+              <figure class="screen-item">
+                <button type="button" class="screen-btn" data-open-screen="2" aria-label="Open screenshot 3 in full size">
+                  <img
+                    data-screen-index="2"
+                    src="./assets/screens/en/06-new-record.jpg"
+                    alt="Junk Tower gameplay screenshot: round over panel showing new height record"
+                    width="720"
+                    height="1280"
+                    loading="lazy"
+                  >
+                </button>
+                <figcaption class="screen-caption" data-i18n="screen3Caption">03 — Round results &amp; new height record</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- EXPANDABLE FUTURE GAMES SLOT -->
+        <div class="future-slot" aria-label="Future games placeholder">
+          <div>
+            <span class="future-slot-tag" data-i18n="futureTag">Workshop Slot #02 // Expandable Catalog</span>
+            <h3 class="future-slot-title" data-i18n="futureTitle">Next Junk World Project</h3>
+            <p class="future-slot-text" data-i18n="futureText">
+              Our games catalog is structured to grow cleanly as new prototypes move from the workbench into production. Follow studio updates via email.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hazard-strip" aria-hidden="true"></div>
+
+    <!-- ABOUT SECTION -->
+    <section class="section section-dark about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag" data-i18n="aboutTag">02 // About the Studio</span>
+            <h2 class="section-title" id="about-heading" data-i18n="aboutTitle">Independent Game Craft from Kazakhstan</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="aboutSubtitle">
+            Small team, bold silhouettes, honest development — making mobile games we genuinely enjoy playing.
+          </p>
+        </div>
+
+        <div class="studio-banner-plate">
+          <img
+            src="./assets/banner-junk-world.jpg"
+            alt="Junk World studio banner featuring the mechanic cat holding a wrench beside the Junk World logo and Junk Tower sign"
+            width="1600"
+            height="533"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-i18n="aboutP1">
+              Junk World is an independent game studio based in Kazakhstan. We focus on compact, high-personality mobile games where tactile mechanics, cartoon humor, and visual clarity come before trends or bloat.
+            </p>
+            <p data-i18n="aboutP2">
+              Every crate, crane, and riveted panel in Junk Tower is tuned to feel lively and readable on a phone screen. Our mascot — the Junk World mechanic cat — sets the tone: resourceful, cheerful, and never taking itself too seriously.
+            </p>
+
+            <div class="about-pillars">
+              <div>
+                <h3 class="pillar-title" data-i18n="pillar1Title">Gameplay First</h3>
+                <p class="pillar-text" data-i18n="pillar1Text">Clear controls, responsive physics, and instant readability without cluttered menus.</p>
+              </div>
+              <div>
+                <h3 class="pillar-title" data-i18n="pillar2Title">Cartoon Character</h3>
+                <p class="pillar-text" data-i18n="pillar2Text">Industrial colors, expressive animation, and visual humor baked into every screen.</p>
+              </div>
+              <div>
+                <h3 class="pillar-title" data-i18n="pillar3Title">Honest Indie Dev</h3>
+                <p class="pillar-text" data-i18n="pillar3Text">Transparent development milestones, real gameplay captures, and direct player support.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-mascot-stage" aria-label="Studio Mascot">
+            <img
+              class="about-mascot-img"
+              src="./assets/cat-clap.png"
+              alt="Junk World mechanic cat clapping cheerfully in steampunk goggles and patched orange vest"
+              width="512"
+              height="384"
+              loading="lazy"
+            >
+            <p class="mascot-note" data-i18n="mascotNote">Official Junk World Mechanic Cat</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="hazard-strip" aria-hidden="true"></div>
+
+    <!-- SUPPORT SECTION -->
+    <section class="section support-section" id="support" aria-labelledby="support-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag" data-i18n="supportTag">03 // Support &amp; Contact</span>
+            <h2 class="section-title" id="support-heading" data-i18n="supportTitle">Player Support &amp; Studio Inquiries</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="supportSubtitle">
+            Questions about Junk Tower, closed testing feedback, or studio inquiries — write to us directly.
+          </p>
+        </div>
+
+        <div class="support-panel">
+          <div>
+            <p class="support-lead" data-i18n="supportLead">
+              Reach our team directly by email. We read every message and appreciate clear bug reports, device notes, and gameplay suggestions.
+            </p>
+
+            <div class="support-email-row">
+              <a class="email-pill" href="mailto:junkworld.dev@gmail.com">junkworld.dev@gmail.com</a>
+              <button type="button" class="btn btn-light" id="copy-email-btn" data-i18n="copyEmail">Copy Email</button>
+              <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <ul class="support-tips">
+              <li data-i18n="supportTip1">For bug reports, include your device model and Android version.</li>
+              <li data-i18n="supportTip2">Let us know whether you play in English or Russian.</li>
+              <li data-i18n="supportTip3">Closed testing inquiries are welcome at the same address.</li>
+            </ul>
+          </div>
+
+          <div class="support-visual">
+            <img
+              class="support-cat-img"
+              src="./assets/cat-awake.png"
+              alt="Junk World mechanic cat smiling and ready to help"
+              width="512"
+              height="384"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="hazard-strip" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">
+          <img src="./assets/logo-junk-world.png" alt="Junk World logo" width="40" height="40" loading="lazy">
+          <span class="footer-brand-name">JUNK WORLD</span>
+        </div>
+        <p class="footer-desc" data-i18n="footerDesc">
+          Independent mobile game studio from Kazakhstan creating tactile, humorous arcade games.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading" data-i18n="footerNavHeading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#games" data-i18n="navGames">Games</a></li>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#support" data-i18n="navSupport">Support</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading" data-i18n="footerLegalHeading">Legal &amp; Contact</h3>
+        <ul class="footer-links">
+          <li><a href="./privacy.html" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="./terms.html" data-i18n="footerTerms">Terms of Service</a></li>
+          <li><a href="./licenses.html" data-i18n="footerLicenses">Licenses</a></li>
+          <li><a href="mailto:junkworld.dev@gmail.com">junkworld.dev@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span data-i18n="footerRights">© 2026 Junk World. All rights reserved.</span>
+      <span data-i18n="footerLocation">Independent Game Studio • Kazakhstan</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR REAL SCREENSHOTS -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot viewer">
+    <div class="lightbox-dialog">
+      <img class="lightbox-img" id="lightbox-img" src="./assets/screens/en/01-junkyard.jpg" alt="">
+      <div class="lightbox-bar">
+        <span class="lightbox-caption" id="lightbox-caption"></span>
+        <div class="lightbox-actions">
+          <button type="button" class="lightbox-btn" id="lightbox-prev" data-i18n="lightboxPrev">Prev</button>
+          <button type="button" class="lightbox-btn" id="lightbox-next" data-i18n="lightboxNext">Next</button>
+          <button type="button" class="lightbox-btn" id="lightbox-close" data-i18n="lightboxClose">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

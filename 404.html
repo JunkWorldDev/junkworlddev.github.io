@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Junk World</title>
+  <meta name="theme-color" content="#0b6ce0">
+  <link rel="icon" type="image/png" href="./assets/logo-junk-world.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="404">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Junk World Home">
+        <img class="brand-logo" src="./assets/logo-junk-world.png" alt="Junk World studio emblem" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">JUNK WORLD</span>
+          <span class="brand-sub" data-i18n="brandSub">Indie Game Studio</span>
+        </span>
+      </a>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="legal-hero">
+      <div class="container">
+        <span class="hero-kicker" data-i18n="notFoundBadge">Error 404 • Junkyard Detour</span>
+        <h1 class="section-title" data-i18n="notFoundTitle">Page Not Found</h1>
+        <p class="section-subtitle" style="color: var(--ink-on-dark-muted); margin-top: 10px;" data-i18n="notFoundLead">
+          Looks like this crate tumbled off the tower. Head back to the main studio page to explore Junk Tower or contact us.
+        </p>
+        <div style="margin-top: 24px;">
+          <a class="btn btn-primary" href="./index.html" data-i18n="backHome">← Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="hazard-strip" aria-hidden="true"></div>
+    <div class="container footer-bottom">
+      <span data-i18n="footerRights">© 2026 Junk World. All rights reserved.</span>
+      <span><a href="mailto:junkworld.dev@gmail.com">junkworld.dev@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
